@@ -9,10 +9,10 @@
 
 <details>
   <summary>𝚏𝚢𝚒</summary>
-  often offtabbed or busy </details>
+  you are allowed to int / c+h! </details>
   <details>
   <summary>𝚍𝚗𝚒</summary>
-  under 15. </details>
+  weird ships, if u are under 15. </details>
 <img src="https://i.pinimg.com/736x/b9/38/54/b93854e5bb1492cd3fd89ffad6044d47.jpg" alt="This may contain: a cat that is laying down on its back with it&#39;s eyes open and tongue out"/>
 
  [ ˙𐃷˙strw](https://anapawz.straw.page).
